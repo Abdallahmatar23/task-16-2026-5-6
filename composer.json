@@ -1,0 +1,19 @@
+{
+    "name": "abdallah/pms",
+    "description": "product management system",
+    "type": "project",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Abdallah\\Pms\\": "App/"
+        }
+    },
+    "authors": [
+        {
+            "name": "abdallah",
+            "email": "abdallahmatar10@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {}
+}
